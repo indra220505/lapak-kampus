@@ -1,0 +1,17 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f3f6f5;color:#14302c;font-family:'Bricolage Grotesque',system-ui,sans-serif}
+header{background:#0f5c50;color:#fff;padding:28px max(20px,calc(50% - 490px))}
+h1{margin:0;font-size:2.4rem} header p{margin:4px 0 0}
+main{max-width:1020px;margin:auto;padding:20px;display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:start}
+form{display:grid;gap:10px;background:#fff;border:2px solid #14302c;border-radius:8px;padding:18px}
+h2,h3{margin:0} label{display:grid;gap:4px;font-size:.9rem}
+input{font:inherit;padding:9px;border:1px solid #8aa;border-radius:4px;width:100%}
+button{font:inherit;padding:8px 16px;border:1px solid #0f5c50;border-radius:4px;background:#0f5c50;color:#fff;cursor:pointer}
+button:disabled{opacity:.45;cursor:default}
+.polos{background:none;color:#0f5c50}
+.daftar{list-style:none;padding:0;margin:14px 0 30px}
+.daftar li{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center;background:#fff;padding:16px;border-bottom:1px solid #cdd9d6}
+.daftar strong{background:#ffcf4d;padding:6px 14px 6px 20px;clip-path:polygon(10px 0,100% 0,100% 100%,10px 100%,0 50%)}
+.aksi{display:flex;gap:8px;grid-column:1/-1}
+table{width:100%;border-collapse:collapse;margin-top:10px} td,th{text-align:left;padding:8px;border-bottom:1px solid #cdd9d6}
+@media(max-width:700px){main{grid-template-columns:1fr}}
